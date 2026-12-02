@@ -81,7 +81,7 @@ def footer(r):
     <div>
       <p class="footer-brand">{BRAND}</p>
       <p>Tankless water heater repair, installation and maintenance serving {CITY}, {STATE} and the Truckee Meadows.</p>
-      <p><strong>Phone:</strong> {tel_link("", PHONE)}<br><strong>Hours:</strong> {HOURS}<br><strong>Service area:</strong> {CITY}, {STATE} {CITY_ZIPS}</p>
+      <p><strong>Phone:</strong> {tel_link("", PHONE)}<br><strong>Email:</strong> <a href="mailto:{EMAIL}">{EMAIL}</a><br><strong>Hours:</strong> {HOURS}<br><strong>Service area:</strong> {CITY}, {STATE} {CITY_ZIPS}</p>
     </div>
     <div><p class="footer-h">Services</p><ul>{svc}</ul></div>
     <div><p class="footer-h">Service Areas</p><ul><li><a href="{r}">Tankless Repair {CITY}</a></li>{loc}</ul></div>
@@ -101,6 +101,7 @@ def business_schema():
         "name": BRAND,
         "url": f"{SITE_URL}/",
         "telephone": PHONE,
+        "email": EMAIL,
         "image": px("hero", 1200),
         "priceRange": "$$",
         "address": {"@type": "PostalAddress", "addressLocality": CITY, "addressRegion": STATE, "postalCode": ZIP, "addressCountry": "US"},
@@ -514,6 +515,7 @@ def build_contact():
   <div class="box">
     <h2>Call or text</h2>
     <p class="big-phone">{tel_link("", PHONE)}</p>
+    <p><strong>Email:</strong> <a href="mailto:{EMAIL}">{EMAIL}</a></p>
     <p><strong>Hours:</strong> {HOURS}</p>
     <p><strong>Service area:</strong> {CITY}, {STATE} {CITY_ZIPS} and nearby, including {", ".join(c["name"] for c in CITIES)}.</p>
     <p>If you can, have your water heater's brand and model handy (it's on the label on the unit) plus any error code it's showing.</p>
@@ -523,7 +525,7 @@ def build_contact():
     {quote_form(r, title="Request a Quote")}
   </div>
 </div></section>"""
-    page("contact/", f"Contact Us | Tankless Water Heater Repair Reno NV | {PHONE}",
+    page("contact/", f"Contact Us | {BRAND} | {PHONE}",
          f"Contact {BRAND} for a quote on tankless water heater repair in Reno, NV and nearby cities. Call {PHONE} or send a request online.",
          body, [business_schema(), breadcrumb_schema(crumbs)], og_img="bath3", priority="0.7")
 
