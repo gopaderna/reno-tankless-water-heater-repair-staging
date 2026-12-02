@@ -7,7 +7,7 @@ EMAIL = "admin@renotanklesswaterheaterrepair.com"
 # Quote forms are sent by FormSubmit (formsubmit.co) to this address.
 # After the first test submission, FormSubmit emails an activation link plus a random alias -
 # paste that alias here to hide the real email from page source.
-FORM_EMAIL = "gopaderna@gmail.com"
+FORM_EMAIL = "admin@renotanklesswaterheaterrepair.com"
 HOURS = "Mon–Sat 7:00am–7:00pm"
 HOURS_SCHEMA = ["Mo-Sa 07:00-19:00"]
 CITY, STATE, ZIP = "Reno", "NV", "89501"
