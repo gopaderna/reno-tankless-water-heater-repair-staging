@@ -1,9 +1,9 @@
 """All site copy lives here. Edit text, services and cities in this file, then run build.py."""
 
 BRAND = "Reno Tankless Water Heater Repair"
-PHONE = "555-555-555"          # placeholder - swap for the tracking number when the site is rented
-PHONE_TEL = "555555555"
-EMAIL = "info@example.com"      # placeholder
+PHONE = "(775) 618-7658"
+PHONE_TEL = "+17756187658"
+EMAIL = "admin@renotanklesswaterheaterrepair.com"
 # Quote forms are sent by FormSubmit (formsubmit.co) to this address.
 # After the first test submission, FormSubmit emails an activation link plus a random alias -
 # paste that alias here to hide the real email from page source.
@@ -35,7 +35,7 @@ SERVICES = [
         "short": "Fast diagnosis and repair for gas and electric tankless units.",
         "kw": "tankless water heater repair in Reno, NV",
         "title": "Tankless Water Heater Repair Reno NV | Same-Day Service",
-        "meta": "No hot water? We repair Rinnai, Navien, Noritz, Rheem, Takagi and other tankless water heaters in Reno, NV. Call 555-555-555 for fast service.",
+        "meta": "No hot water? We repair Rinnai, Navien, Noritz, Rheem, Takagi and other tankless water heaters in Reno, NV. Call (775) 618-7658 for fast service.",
         "img": "fitting",
         "intro": [
             "When a tankless water heater quits, the whole house feels it: cold showers, a dishwasher that won't clean and a family that's not happy. We repair gas and electric tankless units throughout Reno, and we come ready with the tools and common parts to fix most problems in one visit.",
@@ -46,7 +46,7 @@ SERVICES = [
         "faqs": [
             ("Do you repair all tankless brands?", "We service most major brands, including Rinnai, Navien, Noritz, Rheem, Takagi, Bosch and A.O. Smith. Tell us your model when you call."),
             ("Is it worth repairing an older tankless unit?", "Often, yes. Well-maintained tankless heaters commonly last 15–20 years. We'll give you an honest repair-versus-replace recommendation."),
-            ("Can you come the same day?", "Same-day service depends on the schedule. Call 555-555-555 and we'll give you the earliest available time."),
+            ("Can you come the same day?", "Same-day service depends on the schedule. Call (775) 618-7658 and we'll give you the earliest available time."),
         ],
     },
     {
@@ -55,7 +55,7 @@ SERVICES = [
         "short": "Properly sized, vented and set up for Reno's altitude.",
         "kw": "tankless water heater installation in Reno, NV",
         "title": "Tankless Water Heater Installation Reno NV | Expert Installers",
-        "meta": "Professional tankless water heater installation in Reno, NV. Correct sizing, gas line, venting and high-altitude setup. Call 555-555-555 for a free quote.",
+        "meta": "Professional tankless water heater installation in Reno, NV. Correct sizing, gas line, venting and high-altitude setup. Call (775) 618-7658 for a free quote.",
         "img": "pipes",
         "intro": [
             "A tankless water heater is only as good as its installation. Undersized gas lines, poor venting and units that aren't set up for altitude are the most common reasons we see tankless heaters struggle around Reno.",
@@ -75,7 +75,7 @@ SERVICES = [
         "short": "Remove mineral scale to restore performance and protect the heat exchanger.",
         "kw": "tankless water heater descaling and flushing in Reno, NV",
         "title": "Tankless Water Heater Flush & Descaling Reno NV",
-        "meta": "Mineral buildup is the #1 enemy of tankless water heaters. We flush and descale tankless units in Reno, NV to restore hot water and extend unit life. Call 555-555-555.",
+        "meta": "Mineral buildup is the #1 enemy of tankless water heaters. We flush and descale tankless units in Reno, NV to restore hot water and extend unit life. Call (775) 618-7658.",
         "img": "gauge",
         "intro": [
             "Minerals in the water slowly coat the inside of a tankless heat exchanger. Scale makes the unit work harder, triggers error codes, reduces hot water flow and can eventually damage the heat exchanger itself.",
@@ -95,7 +95,7 @@ SERVICES = [
         "short": "We decode the error and fix the cause, not just reset the unit.",
         "kw": "tankless water heater error code troubleshooting in Reno, NV",
         "title": "Tankless Water Heater Error Codes Reno NV | Troubleshooting",
-        "meta": "Rinnai, Navien or Noritz showing an error code? Our Reno technicians diagnose and fix the cause of tankless error codes. Call 555-555-555.",
+        "meta": "Rinnai, Navien or Noritz showing an error code? Our Reno technicians diagnose and fix the cause of tankless error codes. Call (775) 618-7658.",
         "img": "tools",
         "intro": [
             "Tankless water heaters report problems through error codes, but the code only points to where to look. An ignition failure code, for example, can come from gas supply, a dirty flame rod, venting or a failing igniter.",
@@ -115,7 +115,7 @@ SERVICES = [
         "short": "Upgrade from a bulky tank to endless hot water.",
         "kw": "tank to tankless water heater conversion in Reno, NV",
         "title": "Tank to Tankless Conversion Reno NV | Upgrade Your Water Heater",
-        "meta": "Switch from a tank water heater to tankless in Reno, NV. We handle sizing, gas line, venting and permits. Call 555-555-555 for a free quote.",
+        "meta": "Switch from a tank water heater to tankless in Reno, NV. We handle sizing, gas line, venting and permits. Call (775) 618-7658 for a free quote.",
         "img": "bath2",
         "intro": [
             "Going tankless means no more waiting for a tank to reheat and more space in your garage or utility closet. It also means you only heat water when you use it.",
@@ -135,7 +135,7 @@ SERVICES = [
         "short": "Correct gas supply and safe venting for tankless performance.",
         "kw": "tankless gas line and venting service in Reno, NV",
         "title": "Tankless Gas Line & Venting Repair Reno NV",
-        "meta": "Undersized gas lines and bad venting cause most tankless problems. We inspect, repair and upgrade gas lines and venting in Reno, NV. Call 555-555-555.",
+        "meta": "Undersized gas lines and bad venting cause most tankless problems. We inspect, repair and upgrade gas lines and venting in Reno, NV. Call (775) 618-7658.",
         "img": "pipes",
         "intro": [
             "Gas tankless water heaters fire large burners in short bursts, so they need a gas supply sized to match. An undersized line can cause ignition failures, temperature swings and error codes, especially when other gas appliances are running.",
@@ -155,7 +155,7 @@ SERVICES = [
         "short": "Protect your tankless unit from Reno's freezing nights.",
         "kw": "tankless water heater freeze protection in Reno, NV",
         "title": "Tankless Water Heater Freeze Repair & Winterization Reno NV",
-        "meta": "Reno winters can freeze and crack tankless water heaters. We repair freeze damage and set up freeze protection in Reno, NV. Call 555-555-555.",
+        "meta": "Reno winters can freeze and crack tankless water heaters. We repair freeze damage and set up freeze protection in Reno, NV. Call (775) 618-7658.",
         "img": "showerhead",
         "intro": [
             "Reno regularly sees freezing nights in winter, and a tankless water heater in a garage, crawlspace or exterior wall is exposed to that cold. Most units have built-in freeze protection, but it only works when the unit has power and gas, and it doesn't protect the exposed piping.",
@@ -175,7 +175,7 @@ SERVICES = [
         "short": "Yearly service that keeps your unit efficient and under warranty.",
         "kw": "tankless water heater maintenance in Reno, NV",
         "title": "Tankless Water Heater Maintenance Reno NV | Annual Service",
-        "meta": "Annual tankless water heater maintenance in Reno, NV: flush, filter cleaning, combustion and venting check. Keep your unit running for years. Call 555-555-555.",
+        "meta": "Annual tankless water heater maintenance in Reno, NV: flush, filter cleaning, combustion and venting check. Keep your unit running for years. Call (775) 618-7658.",
         "img": "bath3",
         "intro": [
             "A tankless water heater can last much longer than a tank, but only with regular maintenance. A yearly visit catches small problems before they turn into a cold shower and a big repair bill.",
